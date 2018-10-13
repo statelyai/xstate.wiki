@@ -1,1 +1,1 @@
-Welcome to the estado wiki!
+Welcome to the xstate wiki!
